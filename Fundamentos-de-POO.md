@@ -1,4 +1,4 @@
-Welcome to the CursoDeJava wiki!
+Bienvenido a la wiki de CursoDeJava
 
 1. ¿Qué es la programación orientada a objetos?
 
